@@ -1,0 +1,22 @@
+.header {
+  text-align: center;
+  padding: 20px 10px;
+  background-image: url('banner2.jpeg');
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  height: 600px;
+  
+}
+
+.title {
+  font-size: 32px;
+  color: #041c50;
+  font-weight: bold;
+}
+
+.subtitle {
+  margin-top: 210px;
+  font-size: 30px;
+  color: #fdf2f2;
+}
